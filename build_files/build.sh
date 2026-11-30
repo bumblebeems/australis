@@ -134,7 +134,7 @@ EOF
 # =============================================================================
 
 # Require australis images to be signed with our cosign key before existing installs will accept updates
-POLICY=/etc/containers/policy.json
+POLICY=/usr/share/containers/policy.json
 jq --arg repo "$IMG_GHCR" --arg name "$IMG_NAME_LOWER" '
     .transports.docker[$repo] = [{
         "type": "sigstoreSigned",
