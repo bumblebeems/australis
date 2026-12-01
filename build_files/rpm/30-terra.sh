@@ -8,7 +8,6 @@ PACKAGES=(
     bitwarden-cli       # cli password manager
     steam               # video games
     starship            # shell prompt
-    zed                 # code editor
 )
 
 dnf5 -y install "${MULTIMEDIA_REPO_OPTS[@]}" --from-repo="$REPO" "${PACKAGES[@]}"
