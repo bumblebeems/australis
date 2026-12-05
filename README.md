@@ -26,6 +26,5 @@ Have a look at [ublue-os/image-template](https://github.com/ublue-os/image-templ
 
 # TODO:
 1. Break up `build.sh` into multiple files. `build.sh` will serve as the entry-point to run modules. New modules should be discovered automatically
-2. `ujust` recipe to check flatpak/brew packages and note which ones are intended to be installed by default and which ones were installed by the user
 3. automations to create PRs when externally sourced files (blex and nano-syntax-highlighting) receive updates
 4. automation to trigger a build on this repo when ublue-os/aurora has a new release
