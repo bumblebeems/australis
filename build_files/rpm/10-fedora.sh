@@ -27,7 +27,9 @@ PACKAGES=(
     yakuake                 # quake-style dropdown terminal
 
     # FONTS
-    ibm-plex-fonts-all      # my preferred font. nerdfonts-patched versions are not in the repos, so they're downloaded from github direct (see FONTS section in build.sh)
+    ibm-plex-fonts-all                  # my preferred font. nerdfonts-patched versions are not in the repos, so they're downloaded from github direct (see FONTS section in build.sh)
+    google-noto-serif-tibetan-vf-fonts  # I think I was missing some weird symbols used for kaomoji?
+    google-noto-sans-bamum-vf-fonts     # same as above ^
 )
 
 dnf5 -y install "${MULTIMEDIA_REPO_OPTS[@]}" "${PACKAGES[@]}"
