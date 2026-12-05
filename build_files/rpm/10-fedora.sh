@@ -10,7 +10,10 @@ PACKAGES=(
     git-delta               # delta: improved diff viewer
     eza                     # ls clone with improvements
     fd-find                 # fd: find if it didnt require a manpage to use
+    niri                    # scrolling WM
+    niri-settings           # GUI config app for niri
     nmap                    # network scanning tool
+    noctalia                # desktop shell for tiling window managers
     hyfetch                 # neofetch for queers
     perl-File-Find          # required by cowsay (load bearing script very important)
     ripgrep                 # speedy grep alternative
