@@ -8,6 +8,11 @@ PACKAGES=(
     bitwarden-cli       # cli password manager
     steam               # video games
     starship            # shell prompt
+
+    # EXPERIMENTAL: Noctalia
+    luciole             # shell
+    noctalia-greeter    # window manager
+    umbriel-nightly     # file manager
 )
 
 dnf5 -y install "${MULTIMEDIA_REPO_OPTS[@]}" --from-repo="$REPO" "${PACKAGES[@]}"
