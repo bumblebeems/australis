@@ -1,0 +1,74 @@
+{
+  "logo": {
+    "type": "auto",
+    "source": "/etc/fastfetch/ascii-logo-fmt.txt",
+    "padding": {
+      "left": 2,
+      "right": 2
+    }
+  },
+  "display": {
+    "duration": {
+      "abbreviation": true,
+      "spaceBeforeUnit": "never"
+    },
+    "color": {
+      "title": "magenta"
+    }
+  },
+  "modules": [
+    "title",
+    "separator",
+    {
+      "type": "os",
+      "format": "{pretty-name}"
+    },
+    {
+      "type": "host",
+      "format": "{family} {name}"
+    },
+    {
+      "type": "kernel",
+      "key": "Linux",
+      "format": "{release}"
+    },
+    "uptime",
+    {
+      "type": "command",
+      "key": "Epoch",
+      "text": "date -d @$(stat -c %W /var) '+%d %b %Y'"
+    },
+    {
+      "type": "packages",
+      "disabled": [
+        "rpm"
+      ]
+    },
+    "shell",
+    "display",
+    {
+      "type": "DE",
+      "key": "DE"
+    },
+    {
+      "type": "WM",
+      "key": "WM",
+      "format": "{pretty-name} ({protocol-name})"
+    },
+    {
+      "type": "CPU",
+      "format": "{name}"
+    },
+    {
+      "type": "GPU",
+      "format": "{vendor} {name}"
+    },
+    "memory",
+    {
+      "type": "disk",
+      "hideFolders": "/:/boot:/boot/efi:/etc:/sysroot:/sysroot/ostree/deploy/default/var"
+    },
+    "break",
+    "colors"
+  ]
+}
